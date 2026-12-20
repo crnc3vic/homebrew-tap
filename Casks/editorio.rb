@@ -1,6 +1,6 @@
 cask "editorio" do
   version "6.8"
-  sha256 "43e4b2807ab2b1f2d5233762f5f0999c06e2adc5ff86ca4eb8d46b79f937a74c"
+  sha256 "f6a02edaedf0aca0f61b5874f9af5b02070137a1299f01e5c45ec78d904bd4d6"
 
   url "https://github.com/crnc3vic/editorio/releases/download/v#{version}/Editorio-#{version}.zip",
       verified: "github.com/crnc3vic/editorio/"
@@ -13,7 +13,7 @@ cask "editorio" do
     strategy :github_latest
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "Editorio.app"
 
