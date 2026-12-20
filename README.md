@@ -5,20 +5,15 @@ Homebrew casks for [Editorio](https://github.com/crnc3vic/editorio) and the othe
 ## Install
 
 ```sh
+brew trust --cask crnc3vic/tap/editorio
 brew install --cask crnc3vic/tap/editorio
 ```
 
-Or tap once and use the short name:
-
-```sh
-brew tap crnc3vic/tap
-brew install --cask editorio
-```
-
-## Upgrade
+Homebrew 7 asks you to trust a tap that is not official, so the first line comes once. After that the short name works:
 
 ```sh
 brew upgrade --cask editorio
+brew info --cask editorio
 ```
 
 ## Uninstall
