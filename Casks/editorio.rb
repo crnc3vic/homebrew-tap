@@ -1,6 +1,6 @@
 cask "editorio" do
-  version "6.8"
-  sha256 "f6a02edaedf0aca0f61b5874f9af5b02070137a1299f01e5c45ec78d904bd4d6"
+  version "6.10"
+  sha256 "04ceb4019373f27f6811b93777d0a2a2ddfd0c13c3f49739cb3c7bff5386f89a"
 
   url "https://github.com/crnc3vic/editorio/releases/download/v#{version}/Editorio-#{version}.zip"
   name "Editorio"
